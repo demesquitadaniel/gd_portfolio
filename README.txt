@@ -1,7 +1,5 @@
-PORTFOLIO INTERACTION PROTOTYPE V9 — POSITIONING & RECRUITER POLISH
+Portfolio Interaction Prototype V10
 
-This update preserves the approved V8 layout, project storytelling, text-only tool lists, imagery and scroll behavior. It adds a sharper opening statement, concise project metadata, a dynamic project counter in the existing navigation, and a compact experience/capabilities section before contact.
+Replace index.html, style.css and script.js in your existing portfolio root. Keep your existing images folder unchanged. No additional assets are required.
 
-Files: index.html, style.css, script.js
-
-Installation: Replace these three files in the root of your existing portfolio project. Keep your existing images folder unchanged. No additional assets are required.
+Changes: refined contact section with email, LinkedIn and résumé links; subtle image fade-in on scroll and gentle 1.02x hover zoom; reduced-motion accessibility support.

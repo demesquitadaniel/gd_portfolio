@@ -283,3 +283,16 @@
   .capabilities-heading { margin-bottom:35px; }
   .capability { grid-template-columns:34px 1fr; padding:16px 0; }
 }
+
+
+/* V10: restrained image reveal and clearer contact invitation. */
+.visual-frame { opacity: 0; transform: translateY(18px); transition: opacity .75s var(--ease), transform .75s var(--ease); }
+.visual-frame.image-visible { opacity: 1; transform: translateY(0); }
+.visual-frame img { transition: transform .4s var(--ease), filter .4s var(--ease); }
+.project-visual:hover .visual-frame img { transform: scale(1.02); }
+.closing-main { max-width: 920px; }
+.closing-copy { max-width: 570px; margin: -22px 0 0; color: var(--color-slate); font-size: clamp(15px, 1.35vw, 18px); line-height: 1.85; }
+.closing-bottom .contact-primary { display: inline-flex; align-items: center; justify-content: center; padding: 13px 20px; color: #fff; background: var(--color-primary); transition: background .25s, transform .25s; }
+.closing-bottom .contact-primary:hover { color: #fff; background: var(--color-secondary); transform: translateY(-2px); }
+@media (max-width: 760px) { .closing-copy { margin-top: -12px; } .closing-bottom .contact-primary { padding: 12px 16px; } }
+@media (prefers-reduced-motion: reduce) { .visual-frame { opacity: 1; transform: none; } .project-visual:hover .visual-frame img { transform: none; } }

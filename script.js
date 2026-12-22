@@ -28,6 +28,22 @@
     generalReveals.forEach(item => item.classList.add('is-visible'));
   }
 
+  // Project imagery fades in gently as it enters the viewport.
+  const projectFrames = document.querySelectorAll('.visual-frame');
+  if ('IntersectionObserver' in window && !reducedMotion) {
+    const imageObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('image-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -4% 0px' });
+    projectFrames.forEach(frame => imageObserver.observe(frame));
+  } else {
+    projectFrames.forEach(frame => frame.classList.add('image-visible'));
+  }
+
   // Tool marks enter softly as each project's tool strip approaches the viewport.
   const toolStrips = document.querySelectorAll('.project-tools');
   if ('IntersectionObserver' in window && !reducedMotion) {
